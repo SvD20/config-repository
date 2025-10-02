@@ -4,9 +4,3 @@ external:
   # Увеличиваем таймаут
   default-timeout: 5s
   zipkin-endpoint: ${ZIPKIN_URL}
-
-management:
-  endpoints:
-    web:
-      exposure:
-        include: refresh

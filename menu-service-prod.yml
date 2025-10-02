@@ -5,10 +5,7 @@ spring:
     password: ${DB_PASSWORD}
     url: ${DB_URL}
   jpa:
-    properties:
-      hibernate:
-        # Выключаем показ sql запросов
-        show_sql: false
+    show_sql: false # Выключаем показ sql запросов
 
 external:
   discovery-service-url: ${DISCOVERY_SERVICE_URL}

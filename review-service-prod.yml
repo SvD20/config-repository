@@ -1,16 +1,11 @@
 spring:
-  # Используем переменные окружения для указания логинов, паролей и урлов
   datasource:
+    # Используем переменные окружения для указания логинов, паролей и урлов
     username: ${DB_USER}
     password: ${DB_PASSWORD}
     url: ${DB_URL}
   jpa:
-    hibernate:
-      ddl-auto: validate
-    properties:
-      hibernate:
-        # Выключаем показ sql запросов
-        show_sql: false
+    show_sql: false # Выключаем показ sql запросов
 
 external:
   discovery-service-url: ${DISCOVERY_SERVICE_URL}
